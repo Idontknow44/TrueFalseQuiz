@@ -15,10 +15,12 @@
         android:id="@+id/tvQuestion"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="TextView"
-        android:textSize="24sp"
+        android:layout_marginTop="68dp"
         android:gravity="center"
-        android:textColor="@color/text"/>
+        android:text="Does 1 + 1 = 2?"
+        android:textColor="@color/text"
+        android:textSize="36sp"
+        android:textStyle="bold" />
 
     <LinearLayout
         android:layout_width="match_parent"

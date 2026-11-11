@@ -6,4 +6,5 @@
     <color name="text">#FFFFFFFF</color>
     <color name="green">#28a745 </color>
     <color name="red">#D93025</color>
+    <color name="button">#838383</color>
 </resources>
