@@ -13,8 +13,18 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="You will see the answer here"
-        android:textSize="28sp"
-        android:textColor="@color/text"/>
+        android:textSize="36sp"
+        android:textColor="@color/text"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/tvExplanation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="You will see the explanation here"
+        android:textAlignment="center"
+        android:textColor="@color/sub_text"
+        android:textSize="24sp" />
 
     <Button
         android:id="@+id/btnBack"
@@ -22,6 +32,14 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
         android:text="Back to question"
+        android:backgroundTint="@color/button"/>
+
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="NextQuestion"
         android:backgroundTint="@color/button"/>
 
 </LinearLayout>

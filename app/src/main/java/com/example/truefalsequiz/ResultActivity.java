@@ -1,8 +1,10 @@
 package com.example.truefalsequiz;
 
+import android.graphics.drawable.Drawable;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
+import android.widget.LinearLayout;
 import android.widget.TextView;
 
 import androidx.activity.EdgeToEdge;
@@ -24,21 +26,39 @@ public class ResultActivity extends AppCompatActivity {
             return insets;
         });
 
+        LinearLayout main = findViewById(R.id.main);
+
         TextView tvResult = findViewById(R.id.tvResult);
+        TextView tvExplanation = findViewById(R.id.tvExplanation);
 
         Button btnBack = findViewById(R.id.btnBack);
+        Button btnNext = findViewById(R.id.btnNext);
 
 
         boolean isCorrect = getIntent().getBooleanExtra("isCorrect", false);
 
+        String explanation = getIntent().getStringExtra("explanation");
+
+
         if (isCorrect) {
-            tvResult.setText("correct");
+            tvResult.setText("good job!");
+            main.setBackgroundColor(getColor(R.color.green));
         } else {
-            tvResult.setText("wrong");
+            tvResult.setText("it's basic math");
+            main.setBackgroundColor(getColor(R.color.red));
         }
+
+        tvExplanation.setText(explanation);
 
 
         btnBack.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                finish();
+            }
+        });
+
+        btnNext.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 finish();

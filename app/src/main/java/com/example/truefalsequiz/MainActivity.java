@@ -15,7 +15,7 @@ import androidx.core.view.WindowInsetsCompat;
 public class MainActivity extends AppCompatActivity {
     boolean correctAnswer = true;
 
-
+    String explanation = "this is the explanation";
     Button btnTrue;
     Button btnFalse;
 
@@ -41,12 +41,14 @@ public class MainActivity extends AppCompatActivity {
                 boolean isCorrect;
                 if (userAnswer == correctAnswer) {
                     isCorrect = true;
+                    explanation = "if you add 1 + 1 you get 2";
                 } else {
                     isCorrect = false;
                 }
 
                 Intent intent = new Intent(MainActivity.this, ResultActivity.class);
                 intent.putExtra("isCorrect", isCorrect);
+                intent.putExtra("explanation", explanation);
                 startActivity(intent);
             }
         });
@@ -61,10 +63,12 @@ public class MainActivity extends AppCompatActivity {
                     isCorrect = true;
                 } else {
                     isCorrect = false;
+                    explanation = "what happens when you add 1 to another 1?";
                 }
 
                 Intent intent = new Intent(MainActivity.this, ResultActivity.class);
                 intent.putExtra("isCorrect", isCorrect);
+                intent.putExtra("explanation", explanation);
                 startActivity(intent);
             }
         });

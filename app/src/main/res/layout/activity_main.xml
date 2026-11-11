@@ -17,7 +17,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="68dp"
         android:gravity="center"
-        android:text="Does 1 + 1 = 2?"
+        android:text="Does 1 + 1 equal 2?"
         android:textColor="@color/text"
         android:textSize="36sp"
         android:textStyle="bold" />

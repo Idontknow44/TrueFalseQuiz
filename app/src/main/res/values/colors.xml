@@ -4,6 +4,7 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
     <color name="text">#FFFFFFFF</color>
+    <color name="sub_text">#999999</color>
     <color name="green">#28a745 </color>
     <color name="red">#D93025</color>
     <color name="button">#838383</color>
