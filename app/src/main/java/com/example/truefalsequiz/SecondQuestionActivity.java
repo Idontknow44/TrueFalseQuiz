@@ -50,6 +50,7 @@ public class SecondQuestionActivity extends AppCompatActivity {
                 Intent intent = new Intent(SecondQuestionActivity.this, ResultActivity.class);
                 intent.putExtra("isCorrect", isCorrect);
                 intent.putExtra("explanation", explanation);
+                intent.putExtra("questionNum", 2);
                 startActivity(intent);
             }
         });
@@ -70,6 +71,7 @@ public class SecondQuestionActivity extends AppCompatActivity {
                 Intent intent = new Intent(SecondQuestionActivity.this, ResultActivity.class);
                 intent.putExtra("isCorrect", isCorrect);
                 intent.putExtra("explanation", explanation);
+                intent.putExtra("questionNum", 2);
                 startActivity(intent);
             }
         });

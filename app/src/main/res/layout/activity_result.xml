@@ -15,7 +15,8 @@
         android:text="You will see the answer here"
         android:textSize="36sp"
         android:textColor="@color/text"
-        android:textStyle="bold"/>
+        android:textStyle="bold"
+        android:textAlignment="center"/>
 
     <TextView
         android:id="@+id/tvExplanation"
@@ -33,13 +34,4 @@
         android:layout_marginTop="24dp"
         android:text="Back to question"
         android:backgroundTint="@color/button"/>
-
-    <Button
-        android:id="@+id/btnNext"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
-        android:text="NextQuestion"
-        android:backgroundTint="@color/button"/>
-
 </LinearLayout>

@@ -49,6 +49,7 @@ public class MainActivity extends AppCompatActivity {
                 Intent intent = new Intent(MainActivity.this, ResultActivity.class);
                 intent.putExtra("isCorrect", isCorrect);
                 intent.putExtra("explanation", explanation);
+                intent.putExtra("questionNum", 1);
                 startActivity(intent);
             }
         });
@@ -69,6 +70,7 @@ public class MainActivity extends AppCompatActivity {
                 Intent intent = new Intent(MainActivity.this, ResultActivity.class);
                 intent.putExtra("isCorrect", isCorrect);
                 intent.putExtra("explanation", explanation);
+                intent.putExtra("questionNum", 1);
                 startActivity(intent);
             }
         });

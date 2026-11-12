@@ -1,5 +1,6 @@
 package com.example.truefalsequiz;
 
+import android.content.Intent;
 import android.graphics.drawable.Drawable;
 import android.os.Bundle;
 import android.view.View;
@@ -32,12 +33,13 @@ public class ResultActivity extends AppCompatActivity {
         TextView tvExplanation = findViewById(R.id.tvExplanation);
 
         Button btnBack = findViewById(R.id.btnBack);
-        Button btnNext = findViewById(R.id.btnNext);
 
 
         boolean isCorrect = getIntent().getBooleanExtra("isCorrect", false);
 
         String explanation = getIntent().getStringExtra("explanation");
+
+        int questionNum = getIntent().getIntExtra("questionNum", 1);
 
 
         if (isCorrect) {
@@ -50,18 +52,21 @@ public class ResultActivity extends AppCompatActivity {
 
         tvExplanation.setText(explanation);
 
+        if (questionNum == 1 && isCorrect)
+            btnBack.setText(("Next Question"));
+        else
+            btnBack.setText(("Back"));
 
         btnBack.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                finish();
-            }
-        });
-
-        btnNext.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                finish();
+                if (questionNum == 1 && isCorrect) {
+                    Intent intent = new Intent(ResultActivity.this, SecondQuestionActivity.class);
+                    startActivity(intent);
+                    finish();
+                } else {
+                    finish();
+                }
             }
         });
     }
